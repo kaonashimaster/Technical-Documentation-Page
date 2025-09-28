@@ -1,0 +1,115 @@
+body {
+	margin: 0;
+	font-family: 'Segoe UI', Arial, sans-serif;
+	background: #f5f6fa;
+	color: #222;
+}
+
+#navbar {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 270px;
+	height: 100vh;
+	background: #22223b;
+	color: #fff;
+	border-right: 2px solid #4a4e69;
+	padding: 1.5rem 1rem 1rem 1.5rem;
+	box-sizing: border-box;
+	overflow-y: auto;
+	z-index: 100;
+}
+
+#navbar header {
+	font-size: 1.4rem;
+	font-weight: bold;
+	margin-bottom: 2rem;
+	letter-spacing: 1px;
+}
+
+.nav-link {
+	display: block;
+	color: #c9ada7;
+	text-decoration: none;
+	font-size: 1.08rem;
+	margin-bottom: 1.2rem;
+	padding: 0.3rem 0.5rem;
+	border-radius: 0.2rem;
+	transition: background 0.2s, color 0.2s;
+}
+.nav-link:hover, .nav-link:focus {
+	background: #4a4e69;
+	color: #fff;
+}
+
+#main-doc {
+	margin-left: 270px;
+	padding: 2.5rem 2.5rem 2.5rem 2.5rem;
+	max-width: 900px;
+}
+
+.main-section {
+	margin-bottom: 2.5rem;
+}
+.main-section header {
+	font-size: 1.3rem;
+	font-weight: bold;
+	margin-bottom: 1rem;
+	color: #22223b;
+}
+.main-section p {
+	margin: 0.7rem 0;
+	line-height: 1.7;
+}
+.main-section ul {
+	margin: 1rem 0 1.5rem 1.5rem;
+}
+.main-section li {
+	margin-bottom: 0.5rem;
+}
+.main-section code {
+	display: block;
+	background: #f2e9e4;
+	color: #22223b;
+	padding: 0.7em 1em;
+	border-radius: 0.3em;
+	margin: 0.7em 0;
+	font-size: 1em;
+	font-family: 'Fira Mono', 'Consolas', monospace;
+	overflow-x: auto;
+}
+
+@media (max-width: 900px) {
+	#main-doc {
+		padding: 1.2rem 0.5rem 1.2rem 0.5rem;
+	}
+	#navbar {
+		width: 180px;
+		padding: 1rem 0.5rem 1rem 0.7rem;
+	}
+	#main-doc {
+		margin-left: 180px;
+	}
+}
+
+@media (max-width: 600px) {
+	#navbar {
+		position: static;
+		width: 100%;
+		height: auto;
+		border-right: none;
+		border-bottom: 2px solid #4a4e69;
+		padding: 0.7rem 0.5rem 0.7rem 0.7rem;
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+	}
+	#main-doc {
+		margin-left: 0;
+		padding: 1rem 0.3rem 1.5rem 0.3rem;
+	}
+	.nav-link {
+		margin-bottom: 0.7rem;
+		font-size: 1rem;
+	}
+}
